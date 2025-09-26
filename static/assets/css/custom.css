@@ -1,0 +1,75 @@
+/* Sidebar */
+.sidenav {
+    background: linear-gradient(to bottom, #2f4858, #4c7083);
+    color: white;
+    box-shadow: 2px 0px 10px rgba(0, 0, 0, 0.2);
+    
+}
+
+.navbar-brand img {
+    height: auto !important; /* Allow natural height */
+    width: auto !important;
+    max-width: 80px !important;
+    max-height: 80px !important;
+}
+
+/* Nav Items */
+.sidenav .nav-link {
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 10px 15px;
+    transition: all 0.3s ease-in-out;
+}
+
+.sidenav .nav-link i {
+    margin-right: 8px;
+    font-size: 18px;
+}
+
+.sidenav .nav-link:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    transform: translateX(5px);
+}
+
+/* Active Nav Item */
+.sidenav .nav-link.active {
+    background: rgba(255, 255, 255, 0.3);
+    color: white;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+/* Logout Button */
+.sidenav .nav-link.text-red {
+    color: #ff4d4d;
+    transition: all 0.3s ease-in-out;
+}
+
+.sidenav .nav-link.text-red:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateX(5px);
+}
+.logo-circle {
+    width: 70px; /* Ensure a square shape */
+    height: 70px;
+    border-radius: 50%; /* Make it circular */
+    object-fit: cover; /* Crop instead of stretching */
+    display: block;
+    margin: auto;
+    max-width: 100%; /* Prevent forced shrink */
+    max-height: 100%; 
+}
+
+
+/* Scrollbar */
+.scrollbar-inner {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.5) transparent;
+}
+
+/* Divider */
+.sidenav hr {
+    border-top: 1px solid rgba(255, 255, 255, 0.4);
+}
